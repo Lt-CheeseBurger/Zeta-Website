@@ -1,0 +1,30 @@
+/* Editable homepage service heading, aligned with the existing service grid. */
+
+.home-service-heading {
+    position: absolute;
+    left: 388px;
+    top: 1120px;
+    width: 1144px;
+    height: 106px;
+    display: grid;
+    grid-template-columns: minmax(0,700px) minmax(0,400px);
+    gap: 44px;
+    align-items: center;
+    background: url("assets/home-service-heading-bg.png") repeat-y;
+    color: #102d39;
+}
+
+.home-service-heading h2 {
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: -1.3px;
+    line-height: 1.08;
+    margin: 0;
+}
+
+.home-service-heading p {
+    font-size: 19px;
+    line-height: 1.35;
+    color: #506e7b;
+    margin: 0;
+}

@@ -1,0 +1,5 @@
+@media(min-width:701px) {
+    .join-page #frame {
+        overflow: clip;
+    }
+}
