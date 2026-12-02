@@ -81,7 +81,7 @@ window.addEventListener('pagereveal', event => {
     root.querySelectorAll('[data-mobile-product]').forEach(a => a.addEventListener('click', () => {
         root.querySelector('select[name="Product"]').value = a.dataset.mobileProduct;
     }));
-    // Only collapse other entries within the same visible client accordion, and keep the new summary in view.
+    // Toggle each client accordion independently and keep its summary in view.
     root.querySelectorAll('.z-client-list').forEach(list => list.addEventListener('click', e => {
         const s = e.target.closest('summary');
         if (!s)
@@ -89,7 +89,7 @@ window.addEventListener('pagereveal', event => {
         const d = s.parentElement;
         const opening = !d.open;
         e.preventDefault();
-        list.querySelectorAll('details').forEach(other => other.open = other === d && opening);
+        d.open = opening;
         if (opening && s.getBoundingClientRect().top < 88)
             s.scrollIntoView({ block: 'start', behavior: 'instant' });
         if (opening && s.getBoundingClientRect().bottom > innerHeight)

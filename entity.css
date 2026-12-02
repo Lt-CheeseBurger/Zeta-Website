@@ -109,3 +109,17 @@
         display: none;
     }
 }
+
+.entity-line > .entity-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex: 0 0 20px;
+    filter: brightness(0) invert(1);
+    opacity: .85;
+}
+.entity-line > .entity-hours-value {
+    width: auto;
+    font-size: 13px;
+}
+.entity-hours { margin-top: 8px; }

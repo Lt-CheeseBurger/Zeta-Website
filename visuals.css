@@ -93,8 +93,8 @@
     --z-icon: url(assets/icons/software.svg);
 }
 
-.tile-network .tile-icon,.dynamic-tabs button[data-id="network"] {
-    --z-icon: url(assets/icons/network.svg);
+.tile-ai .tile-icon,.dynamic-tabs button[data-id="ai"] {
+    --z-icon: url(assets/icons/ai.svg);
 }
 
 .tile-migration .tile-icon,.dynamic-tabs button[data-id="migration"] {

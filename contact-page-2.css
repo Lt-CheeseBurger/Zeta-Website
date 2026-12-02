@@ -28,7 +28,7 @@
     min-height: 0;
     display: grid;
     grid-template-columns: repeat(2,minmax(0,1fr));
-    grid-template-rows: auto auto auto minmax(0,1fr) auto auto;
+    grid-template-rows: auto auto auto minmax(0,1fr) auto;
     gap: 20px 14px;
     align-items: start;
 }
@@ -107,3 +107,7 @@
     outline: 3px solid #00b8d1;
     outline-offset: 2px;
 }
+
+.desktop-enquiry-form label:has(input[type=tel]) { grid-column: 1/-1; }
+
+.desktop-map-heading { position:absolute; left:1073px; top:890px; width:430px; height:35px; margin:0; padding:5px 0; background:#fff; color:#102d39; font:600 20px Arial,sans-serif; z-index:3; }

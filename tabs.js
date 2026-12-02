@@ -1,7 +1,7 @@
 (() => {
     const page = location.pathname.split('/').pop().replace('.html', '');
     const configs = {
-        services: [['software', 'Software Development'], ['network', 'Networking & Infrastructure'], ['migration', 'Data Migration'], ['maintenance', 'Maintenance Services']],
+        services: [['software', 'Software Development'], ['ai', 'Artificial Intelligence'], ['migration', 'Data Migration'], ['maintenance', 'Maintenance Services']],
         products: [['ep', 'e-Procurement'], ['erp', 'ERP'], ['ar', 'Ar-Rahnu'], ['smk', 'Sistem Maklumat Koperasi']],
         projects: [['cat0', 'Software Development'], ['cat1', 'Maintenance'], ['cat2', 'Services']],
         company: [['about', 'About Company'], ['why', 'Why Choose Us'], ['clients', 'Our Clients']]
@@ -132,9 +132,9 @@
             else {
                 const products = {
                     ep: ['e-Procurement System', 'Full procurement lifecycle system including vendor registration, RFQ/RFP management, evaluation workflow, contract management, and reporting.', ['Vendor registration', 'RFQ/RFP management', 'Evaluation workflow', 'Contract management & reporting']],
-                    erp: ['ERP System', 'Integrated enterprise resource planning solution covering finance, procurement, inventory, project monitoring, sales, and operational management.', ['Finance', 'Procurement & inventory', 'Project monitoring', 'Sales & operational management']],
-                    ar: ['Ar-Rahnu System', 'End-to-end Islamic pawn broking solution supporting customer management, gold valuation, financing, redemption, and operational reporting.', ['Customer management', 'Gold valuation', 'Financing & redemption', 'Operational reporting']],
-                    smk: ['Sistem Maklumat Koperasi', 'Comprehensive cooperative management system covering membership, financing, contributions, welfare, accounting integration, and reporting.', ['Membership & contributions', 'Financing & welfare', 'Accounting integration', 'Reports']]
+                    erp: ['ERP System', 'Integrated enterprise resource planning solution covering customer management, vendor management, RFx processing, and procurement.', ['Customer management', 'Vendor management', 'RFx processing', 'Procurement', 'Accounting', 'Reporting', 'Inventory', 'Accept movement', 'Warehouse', 'Billing management']],
+                    ar: ['Ar-Rahnu System', 'End-to-end Islamic pawn broking solution supporting customer management, gold valuation, financing, redemption, and operational reporting.', ['Pledge processing', 'Pledge period extension', 'Integration with BUSAR', 'Redemption & auction']],
+                    smk: ['Sistem Maklumat Koperasi', 'Comprehensive cooperative management system covering membership, financing, contributions, welfare, accounting integration, and reporting.', ['Membership', 'Fee and saving', 'Welfare', 'Loan management', 'Accounting', 'Digital voucher']]
                 };
                 const [title, desc, features] = products[active];
                 const dark = ['erp', 'smk'].includes(active);
@@ -305,9 +305,7 @@
             event.preventDefault();
             const opening = !details.open;
             const previousTop = summary.getBoundingClientRect().top;
-            list.querySelectorAll('details').forEach(item => {
-                item.open = item === details && opening;
-            });
+            details.open = opening;
             layout();
             summary.focus({ preventScroll: true });
             const mobileNav = document.querySelector('#z-sticky.is-visible');

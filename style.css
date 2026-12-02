@@ -283,11 +283,11 @@ body {
 }
 
 .service-body small {
-    font-size: 16px;
+    font-size: 18px;
     color: #527985;
     background: #e1eef1;
-    border-radius: 15px;
-    padding: 5px 12px;
+    border-radius: 20px;
+    padding: 7px 15px;
 }
 
 .service-body h2 {
