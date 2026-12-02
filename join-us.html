@@ -14,6 +14,7 @@
         <link href="sharp.css" rel="stylesheet"/>
         <link href="join-us-page-2.css" rel="stylesheet"/>
         <link href="join-us-page-3.css" rel="stylesheet"/>
+        <link href="careers.css" rel="stylesheet"/>
     </head>
     <body class="join-page">
         <div class="mobile-nav">
@@ -27,8 +28,7 @@
         </div>
         <!-- Desktop layout -->
         <main id="frame">
-            <div data-footer-tail="431" id="design" style="height:2027px">
-                <img alt="" class="art" src="assets/join-us.webp"/>
+            <div data-footer-tail="431" id="design" style="height:1900px">
                 <div class="sr">ZETA
 Integrated Solutions Sdn Bhd
 Build Your Career 
@@ -42,31 +42,8 @@ Products
 Projects
 Join Us
 Contact Us
-Apply now
-Submit your application
-Fill in your details, choose the position and upload your resume.
-Full name *
-e.g. Ahmad Faiz
-Email *
-Phone number *
-name@example.com
-+60 12-345 6789
-Select position *
-Internship placement program
-Internship placement program
-Programmer
-Technical Support
-Resume / CV *
-▾
-Apply now
-Build solutions that work
-with us
-Submit your resume / curriculum vitae and our team will get in
-touch.
-Submit your application
-⇪
-Upload your resume
-Choose file
+Apply now // Active positions
+Current job openings
 ZETA
 Zeta Integrated Solution Sdn. Bhd. (660785-X) is
 an established Malaysian technology provider
@@ -74,7 +51,7 @@ delivering ICT infrastructure, software and AI
 solutions.
 Solutions
 Software Development
-Networking &amp; Infrastructure
+Artificial Intelligence
 Data Migration
 Maintenance Services
 Company
@@ -91,24 +68,7 @@ sales@zetasb.com.my
 © Copyright 2025. Zeta Integrated Solution Sdn. Bhd. All rights reserved.
 Privacy Policy · Terms of Service
 </div>
-                <span id="application" style="position:absolute;top:650.0px"></span>
-                <form action="/submit" enctype="multipart/form-data" method="post">
-                    <input name="page" type="hidden" value="join-us"/>
-                    <input aria-label="Full name" class="field" name="Full name" placeholder="e.g. Ahmad Faiz" required="" style="left:986px;top:805.0px;width:510px;height:55px" type="text"/>
-                    <input aria-label="Email" class="field" name="Email" placeholder="name@example.com" required="" style="left:986px;top:905.0px;width:245px;height:55px" type="email"/>
-                    <input aria-label="Phone" class="field" name="Phone" placeholder="+60 12-345 6789" required="" style="left:1248px;top:905.0px;width:248px;height:55px" type="tel"/>
-                    <select aria-label="Position" class="field" name="Position" required="" style="left:986px;top:1010.0px;width:510px;height:55px">
-                        <option value="">Select position</option>
-                        <option>Internship placement program</option>
-                        <option>Programmer</option>
-                        <option>Technical Support</option>
-                        <option>Business Analyst</option>
-                        <option>Engineer</option>
-                        <option>Project Manager</option>
-                    </select>
-                    <input accept=".pdf,.doc,.docx,.zip" aria-label="Resume" class="field" name="Resume" placeholder="" required="" style="left:986px;top:1160.0px;width:510px;height:185px" type="file"/>
-                    <button aria-label="Submit your application" class="hot" style="left:986px;top:1370.0px;width:510px;height:65px" type="submit"></button>
-                </form>
+                <section aria-label="Current job openings" class="careers careers-desktop" id="careers-desktop"></section>
                 <header class="sharp-hero sharp-join-us" style="height:540px;--hero-photo:url(assets/mobile-hero-join-us.webp)">
                     <a aria-label="ZETA home" class="sharp-brand" href="index.html">
                         <img alt="" src="assets/zeta-mark.png"/>
@@ -153,24 +113,8 @@ Privacy Policy · Terms of Service
                 <h1>Build Your Career <em>With Us.</em></h1>
                 <p>If you are an energetic person who loves a challenging working experience, come and join us at Zeta Integrated Solution Sdn. Bhd.</p>
             </header>
-            <section class="z-section">
-                <article class="z-card">
-                    <h2>Build solutions that work with us</h2>
-                    <p>Submit your resume / curriculum vitae and our team will get in touch.</p>
-                </article>
-                <div class="z-card z-form-card">
-                    <h2>Submit your application</h2>
-                    <p>Fill in your details, choose the position and upload your resume.</p>
-                    <form action="/submit" class="z-form" enctype="multipart/form-data" id="mobile-form" method="post">
-                        <input name="page" type="hidden" value="join-us"/>
-                        <label>Full name *<input aria-label="Full name" name="Full name" placeholder="e.g. Ahmad Faiz" required="" type="text"/></label>
-                        <label>Email *<input aria-label="Email" name="Email" placeholder="name@example.com" required="" type="email"/></label>
-                        <label>Phone *<input aria-label="Phone" name="Phone" placeholder="+60 12-345 6789" required="" type="tel"/></label>
-                        <label>Select position *<select aria-label="Position" name="Position" required=""><option value="">Select position</option><option>Internship placement program</option><option>Programmer</option><option>Technical Support</option><option>Business Analyst</option><option>Engineer</option><option>Project Manager</option></select></label>
-                        <label>Resume / CV *<input accept=".pdf,.doc,.docx,.zip" aria-label="Resume" name="Resume" placeholder="" required="" type="file"/></label>
-                        <button aria-label="Submit your application" class="z-cta" type="submit">Submit your application</button>
-                    </form>
-                </div>
+            <section aria-label="Current job openings" class="z-section">
+                <div class="careers careers-mobile" id="careers-mobile"></div>
             </section>
         </main>
         <!-- Contact information -->
@@ -186,7 +130,7 @@ Privacy Policy · Terms of Service
                 </a>
                 <div class="zeta-contact-item">
                     <img alt="Office hours:" decoding="async" height="24" src="assets/footer-icons/business-hour.png" width="24"/>
-                    <span><strong>9:00 AM – 5:00 PM</strong></span>
+                    <span><strong>Mon–Fri, 09:00–17:00</strong></span>
                 </div>
             </div>
         </section>
@@ -201,7 +145,7 @@ Privacy Policy · Terms of Service
                     <nav aria-label="Solutions">
                         <h2>Solutions</h2>
                         <a href="services.html#software">Software Development</a>
-                        <a href="services.html#network">Networking &amp; Infrastructure</a>
+                        <a href="services.html#ai">Artificial Intelligence</a>
                         <a href="services.html#migration">Data Migration</a>
                         <a href="services.html#maintenance">Maintenance Services</a>
                     </nav>
@@ -217,6 +161,7 @@ Privacy Policy · Terms of Service
             </div>
         </footer>
         <script src="site.js"></script>
+        <script src="careers-data.js"></script>
         <script src="join-us-page.js"></script>
         <script src="polish.js"></script>
     </body>

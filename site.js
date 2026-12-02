@@ -31,9 +31,9 @@ document.querySelectorAll('input[type=file]').forEach(input => {
 
 document.querySelectorAll('details').forEach(details => {
     details.addEventListener('toggle', () => {
-        if (!details.open || details.closest('#z-mobile')) return;
+        if (!details.open || details.closest('#z-mobile, .client-list')) return;
         document.querySelectorAll('#design details').forEach(other => {
-            if (other !== details) other.open = false;
+            if (other !== details && !other.closest('.client-list')) other.open = false;
         });
     });
 });
